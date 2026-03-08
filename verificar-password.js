@@ -1,7 +1,7 @@
-const bcrypt = require('./node_modules/bcryptjs');
+const bcrypt = require('');
 
 // Hash que está en la base de datos
-const hashFromDB = '$2b$10$NR8eRuuAB12JoHe81ZYnG.i2/5k/D5TKrxc7Pk74W4rgzADdABM9G';
+const hashFromDB = '';
 
 // Contraseñas comunes para probar
 const passwordsToTest = [
